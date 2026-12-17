@@ -34,9 +34,9 @@ A browser tab opens at `http://localhost:8501`. In the sidebar, choose **Upload 
 
 ## Screenshots
 
-![Summary numbers and failed logins over time](screenshots/dashboard-summary.png)
+![Summary numbers and failed logins over time](images/dashboard-summary.png)
 
-![Failed logins by IP and the alerts table](screenshots/dashboard-alerts.png)
+![Failed logins by IP and the alerts table](images/dashboard-alerts.png)
 
 ## Command-line tool
 
