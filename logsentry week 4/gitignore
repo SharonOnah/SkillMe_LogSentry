@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+# never commit real logs
+real_*.log

@@ -1,0 +1,38 @@
+Dec  4 09:03:02 ubuntu-vm sshd[1492]: Accepted password for alice from 192.168.1.10 port 47927 ssh2
+Dec  4 09:05:01 ubuntu-vm CRON[2201]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  4 09:11:51 ubuntu-vm sshd[2542]: Accepted publickey for bob from 192.168.1.11 port 46100 ssh2
+Dec  4 09:12:44 ubuntu-vm sudo[2202]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 09:19:09 ubuntu-vm sshd[1686]: Accepted password for dave from 192.168.1.45 port 57651 ssh2
+Dec  4 09:28:41 ubuntu-vm sshd[9656]: Accepted password for dave from 192.168.1.45 port 40491 ssh2
+Dec  4 09:31:05 ubuntu-vm sshd[5036]: Failed password for carol from 192.168.1.23 port 50871 ssh2
+Dec  4 09:55:35 ubuntu-vm sshd[9320]: Accepted publickey for dave from 192.168.1.45 port 54805 ssh2
+Dec  4 10:00:00 ubuntu-vm sshd[4487]: Failed password for bob from 192.168.1.99 port 53787 ssh2
+Dec  4 10:02:44 ubuntu-vm sshd[2655]: Failed password for dave from 192.168.1.45 port 50912 ssh2
+Dec  4 10:06:54 ubuntu-vm sshd[2094]: Accepted publickey for dave from 192.168.1.45 port 52665 ssh2
+Dec  4 10:15:00 ubuntu-vm sshd[5420]: Failed password for bob from 192.168.1.99 port 40015 ssh2
+Dec  4 10:20:10 ubuntu-vm sshd[2217]: Connection closed by 192.168.1.10 port 51234 [preauth]
+Dec  4 10:20:28 ubuntu-vm sshd[4828]: Accepted password for dave from 192.168.1.45 port 57010 ssh2
+Dec  4 10:30:00 ubuntu-vm sshd[5983]: Failed password for bob from 192.168.1.99 port 59422 ssh2
+Dec  4 10:31:00 ubuntu-vm sshd[5557]: Accepted password for carol from 192.168.1.23 port 54985 ssh2
+Dec  4 10:32:18 ubuntu-vm sshd[2768]: Accepted password for bob from 192.168.1.11 port 42301 ssh2
+Dec  4 10:35:59 ubuntu-vm sshd[6165]: Accepted password for dave from 192.168.1.45 port 48322 ssh2
+Dec  4 10:45:00 ubuntu-vm sshd[4452]: Failed password for bob from 192.168.1.99 port 40643 ssh2
+Dec  4 11:00:00 ubuntu-vm sshd[1981]: Failed password for invalid user admin from 192.168.1.150 port 40358 ssh2
+### corrupted entry ###
+Dec  4 11:00:00 ubuntu-vm sshd[7459]: Failed password for bob from 192.168.1.99 port 46137 ssh2
+Dec  4 11:00:09 ubuntu-vm sshd[8976]: Failed password for invalid user admin from 192.168.1.150 port 55235 ssh2
+Dec  4 11:00:18 ubuntu-vm sshd[4086]: Failed password for invalid user admin from 192.168.1.150 port 45822 ssh2
+Dec  4 11:00:29 ubuntu-vm sshd[9337]: Failed password for invalid user admin from 192.168.1.150 port 54661 ssh2
+Dec  4 11:00:41 ubuntu-vm sshd[3145]: Failed password for invalid user admin from 192.168.1.150 port 46248 ssh2
+Dec  4 11:00:55 ubuntu-vm sshd[7287]: Failed password for invalid user admin from 192.168.1.150 port 53737 ssh2
+Dec  4 11:01:09 ubuntu-vm sshd[7469]: Failed password for invalid user admin from 192.168.1.150 port 43817 ssh2
+Dec  4 11:21:00 ubuntu-vm sshd[3205]: Accepted publickey for carol from 192.168.1.23 port 43866 ssh2
+Dec  4 11:30:24 ubuntu-vm sshd[2196]: Accepted publickey for alice from 192.168.1.10 port 53755 ssh2
+Dec  4 11:49:43 ubuntu-vm sshd[2427]: Accepted publickey for bob from 192.168.1.11 port 51039 ssh2
+Dec  4 11:54:43 ubuntu-vm sshd[4436]: Accepted password for alice from 192.168.1.10 port 46996 ssh2
+Dec  4 12:00:00 ubuntu-vm sshd[2643]: Failed password for invalid user alice from 192.168.1.180 port 59726 ssh2
+Dec  4 12:00:20 ubuntu-vm sshd[3397]: Failed password for invalid user bob from 192.168.1.180 port 41379 ssh2
+Dec  4 12:00:40 ubuntu-vm sshd[8234]: Failed password for invalid user carol from 192.168.1.180 port 46987 ssh2
+Dec  4 12:01:00 ubuntu-vm sshd[1156]: Failed password for invalid user dave from 192.168.1.180 port 48463 ssh2
+Dec  4 12:01:20 ubuntu-vm sshd[6389]: Failed password for invalid user erin from 192.168.1.180 port 59999 ssh2
+Dec  4 12:01:40 ubuntu-vm sshd[7327]: Failed password for invalid user frank from 192.168.1.180 port 49709 ssh2
