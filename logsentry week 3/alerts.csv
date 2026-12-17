@@ -1,0 +1,4 @@
+time,ip,user,count,rule
+2026-12-04 11:00:41,192.168.1.150,admin,5,brute_force
+2026-12-04 12:01:20,192.168.1.180,multiple,5,brute_force
+2026-12-04 12:01:20,192.168.1.180,multiple,5,password_spraying
