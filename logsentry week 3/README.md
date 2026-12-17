@@ -82,9 +82,6 @@ Example `alerts.json` entry:
 }
 ```
 
-## Using your own logs
-
-On Ubuntu, authentication logs are usually in `/var/log/auth.log` and need `sudo` to read. Before committing anything to GitHub, replace real usernames and IP addresses with fake ones. The `.gitignore` in this folder ignores any file named `real_*.log` to help avoid committing real logs by accident.
 
 ## Limitations
 
