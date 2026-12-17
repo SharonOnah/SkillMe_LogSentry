@@ -32,12 +32,6 @@ streamlit run app.py
 
 A browser tab opens at `http://localhost:8501`. In the sidebar, choose **Upload a log file** (pick the matching format) or **Use a built-in sample**.
 
-## Screenshots
-
-![Summary numbers and failed logins over time](images/dashboard-summary.png)
-
-![Failed logins by IP and the alerts table](images/dashboard-alerts.png)
-
 ## Command-line tool
 
 ```
@@ -99,6 +93,12 @@ This runs the tests from earlier weeks as well as the new ones, including a chec
 ## Private and public addresses 
 
 Each IP address is classified with Python's `ipaddress` module. Private addresses (such as `192.168.x.x` and `10.x.x.x`) are blue and public addresses are orange. Reserved or unusual ranges are grey. The colours appear in the by-IP chart and the alerts table.
+
+## Screenshots
+
+![Summary numbers and failed logins over time](images/dashboard-summary.png)
+
+![Failed logins by IP and the alerts table](images/dashboard-alerts.png)
 
 ## Limitations
 
