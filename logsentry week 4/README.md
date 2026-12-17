@@ -96,7 +96,7 @@ python -m pytest
 
 This runs the tests from earlier weeks as well as the new ones, including a check that the dashboard loads and shows results for each sample.
 
-## Private and public addresses (stretch goal)
+## Private and public addresses 
 
 Each IP address is classified with Python's `ipaddress` module. Private addresses (such as `192.168.x.x` and `10.x.x.x`) are blue and public addresses are orange. Reserved or unusual ranges are grey. The colours appear in the by-IP chart and the alerts table.
 
